@@ -7,7 +7,7 @@ Les échanges se font avec les fonctions C POSIX write(...) et read(...). La for
 
 > TYPE/LENGTH/SENDTIME/DATA/END
 
-### ### ### ### Exemple :
+### Exemple :
 
 > 200/21/01348201/FROM:toto@insa-cvl.fr/END
 
