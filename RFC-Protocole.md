@@ -13,11 +13,11 @@ Les échanges se font avec les fonctions C POSIX write(...) et read(...). La for
 
 Les différents champs d'information pourront être récupérés grâce a un parser (analyseur syntaxique).
 
-TYPE : Contient un entier a 3 chiffres qui permet de déterminer la fonction du message.
-LENGTH : Contient la taille de DATA.
-SENDTIME : Contient la date d'envoi en secondes depuis le 1er janvier 1970.
-DATA : Contient les données a envoyer.
-END : Indique la fin du message.
+* TYPE : Contient un entier a 3 chiffres qui permet de déterminer la fonction du message.
+* LENGTH : Contient la taille de DATA.
+* SENDTIME : Contient la date d'envoi en secondes depuis le 1er janvier 1970.
+* DATA : Contient les données a envoyer.
+* END : Indique la fin du message.
 
 ### ETAPE 1 : SESSION-INITIATE
 Le client 1 voulant se connecter a un autre envoie d'abord un message SESSION-INITIATE contenant son nom. Le message est du type:
