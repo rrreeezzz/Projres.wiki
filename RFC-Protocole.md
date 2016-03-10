@@ -9,7 +9,7 @@ Les échanges se font avec les fonctions C POSIX write(...) et read(...). La for
 
 ### Exemple :
 
-> 200/21/01348201/FROM:toto@insa-cvl.fr/END
+> 200/21/01348201/FROM:toto/END
 
 Les différents champs d'information pourront être récupérés grâce a un parser (analyseur syntaxique).
 
