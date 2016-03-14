@@ -1,6 +1,6 @@
 # Schéma d'une session de base
 
-![](http://i.imgur.com/bFncOo4.jpg)
+![](http://i.imgur.com/iIImUrz.jpg)
 
 Les échanges se font avec les fonctions C POSIX write(...) et read(...). La forme de ses communications est une chaîne de caractères de la forme :
 
