@@ -1,7 +1,6 @@
 # Schéma d'une session de base
 
-
-*REFAIRE SCHEMA*
+![](http://i.imgur.com/bFncOo4.jpg)
 
 Les échanges se font avec les fonctions C POSIX write(...) et read(...). La forme de ses communications est une chaîne de caractères de la forme :
 
