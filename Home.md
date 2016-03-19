@@ -1,5 +1,5 @@
-Bienvenu sur notre Wiki !
+Bienvenue sur notre Wiki !
 
-Celui-ci vous explique comment fonctionne notre protocole.
+Celui-ci explique comment fonctionne notre protocole.
 
-Tout ceci est réalisé dans le cadre de nos études, à l'INSA Centre Val de Loire.
+Ce projet est réalisé dans le cadre de nos études à l'INSA Centre-Val de Loire.
