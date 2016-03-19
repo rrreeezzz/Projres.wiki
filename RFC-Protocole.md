@@ -2,7 +2,7 @@
 
 ![](http://i.imgur.com/iIImUrz.jpg)
 
-Les échanges se font avec les fonctions C POSIX write(...) et read(...). La forme de ses communications est une chaîne de caractères de la forme :
+Les échanges se font avec les fonctions C POSIX write(...) et read(...). Les communications sont représentées par une chaîne de caractères de la forme :
 
 > TYPE/LENGTH/SENDTIME/DATA/END
 
