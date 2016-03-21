@@ -36,3 +36,6 @@ Pour finir, le client 1 lui répond par un message SESSION-CONFIRMED avec son no
 Après ces trois étapes, les échanges peuvent commencer.
 
 Quand le client 1 est déjà connecté au client 2, le programme gère en interne le fait que cette connexion existe déjà. Cependant, pour plus de sécurité, si le client 1 force une deuxième connexion avec le client 2, ce dernier envoie un message d'erreur SESSION_DENIED.
+
+### LONGUEUR MESSAGE:
+On ne peut réceptionner des messages infiniment long, même si TCP le permet au niveau réseau. Nous devons donc définir une taille des messages envoyé, et si ceux si la dépasse, couper le message en plusieurs parties.
