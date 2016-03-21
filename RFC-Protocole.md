@@ -13,7 +13,7 @@ Les échanges se font avec les fonctions C POSIX write(...) et read(...). Les co
 Les différents champs d'information pourront être récupérés grâce a un parser (analyseur syntaxique).
 
 * TYPE : Contient un entier à 3 chiffres qui permet de déterminer la fonction du message.
-* LENGTH : Contient la taille de DATA.
+* LENGTH : Contient le nombre de message a recevoir (1 si data <= 100 caractères).
 * SENDTIME : Contient la date d'envoi en secondes depuis le 1er janvier 1970.
 * DATA : Contient les données à envoyer.
 * END : Indique la fin du message.
@@ -39,3 +39,4 @@ Quand le client 1 est déjà connecté au client 2, le programme gère en intern
 
 ### LONGUEUR MESSAGE:
 On ne peut réceptionner des messages infiniment long, même si TCP le permet au niveau réseau. Nous devons donc définir une taille des messages envoyé, et si ceux si la dépasse, couper le message en plusieurs parties.
+On définit alors les constantes WRITE_SIZE=100 et MSG_SIZE=125, la taille de MSG_SIZE est plus grande, cela permet de rajouter les champs TYPE/LENGHT...
