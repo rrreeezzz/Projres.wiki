@@ -28,8 +28,13 @@ Voici la liste des codes qui font référence à la partie TYPE dans une trame.
 * 308 : TRANSFER_END
 
 ### ANNUAIRE ###
-* 403 : SEARCH_CONTACT
-* 411 : SEARCH_ERROR
+* 400 : SERVER_INIT
+* 401 : SERVER_CONFIRM
+* 402 : REQUEST_CONTACT
+* 403 : REQUEST_ANSWERED
+* 404 : ERASE_CONFIRMED
+* 410 : SERVER_ERROR (Client with similar username is already connected)
+* 411 : REQUEST_ERROR (Client with username requested is not online)
 
 ### VOCAL ###
 * 500 : VOCAL_BEGIN
