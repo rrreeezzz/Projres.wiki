@@ -23,8 +23,8 @@ Voici la liste des codes qui font référence à la partie TYPE dans une trame.
 * 304 : SESSION_ABORTED (non implémenté)
 
 * 305 : TRANSFER_REFUSED
-* 306 : TRANSFER_CANCELLED (non implémenté)
-* 307 : TRANSFER_ABORTED (non implémenté)
+* 306 : TRANSFER_CANCELLED
+* 307 : TRANSFER_ABORTED
 * 308 : TRANSFER_END
 
 ### ANNUAIRE ###
