@@ -2,11 +2,11 @@
 
 Voici la liste des codes qui font référence à la partie TYPE dans une trame.
 
-### MESSAGES
+### MESSAGES ###
 * 100 : NORMAL_MESSAGE
-* 101 : TRANSFER_MESSAGE
+* 102 : TRANSFER_MESSAGE
 
-### CONNEXIONS:
+### CONNEXIONS ###
 * 200 : SESSION_INITIATE
 * 201 : SESSION_ACCEPT
 * 202 : SESSION_CONFIRMED
@@ -15,13 +15,27 @@ Voici la liste des codes qui font référence à la partie TYPE dans une trame.
 * 204 : TRANSFER_ACCEPT
 * 205 : TRANSFER_BEGIN
 
-### DECONNEXIONS:
+### DECONNEXIONS ###
 * 300 : SESSION_DENIED (connection denied : too many clients online)
 * 301 : SESSION_DENIED (connection denied : user already connected)
 * 302 : SESSION_DENIED (connection denied : refused by distant client)
 * 303 : SESSION_END
+* 304 : SESSION_ABORTED (non implémenté)
 
-* 304 : TRANSFER_REFUSED
-* 305 : TRANSFER_CANCELLED
-* 306 : TRANSFER_ABORTED
-* 307 : TRANSFER_END
+* 305 : TRANSFER_REFUSED
+* 306 : TRANSFER_CANCELLED (non implémenté)
+* 307 : TRANSFER_ABORTED (non implémenté)
+* 308 : TRANSFER_END
+
+### ANNUAIRE ###
+* 403 : SEARCH_CONTACT
+* 411 : SEARCH_ERROR
+
+### VOCAL ###
+* 500 : VOCAL_BEGIN
+* 501 : VOCAL_MSG
+* 502 : VOCAL_END
+
+### RUPTURE ###
+* 600 : PING
+* 601 : PONG
